@@ -49,3 +49,7 @@ https://home.openweathermap.org/api_keys
 
 ```bash
 git clone https://github.com/supriya-2112/weather-app.git
+Author
+Name: Supriya
+GitHub: https://github.com/supriya-2112
+Email: supriyavelmurugan@gmail.com
